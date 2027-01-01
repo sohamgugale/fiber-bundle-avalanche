@@ -1,0 +1,2 @@
+metric,log_log_slope,prefactor,n_sizes,interpretation
+sample standard deviation,-0.4913889863,0.2435283151,5,"descriptive log-log fit, not a universal exponent"

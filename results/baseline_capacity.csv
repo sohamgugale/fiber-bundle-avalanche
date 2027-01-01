@@ -1,0 +1,2 @@
+repeats,critical_load_theory,critical_load_sim_mean,critical_stress_theory,critical_stress_mean,critical_stress_sd,critical_stress_se,critical_stress_ci_low,critical_stress_ci_high,bias,relative_bias_pct,n_fibers,seed,first_critical_stress,first_collapse_load,first_collapse_size
+100,0.5,0.4991775165,0.25,0.2500075268,0.0007463642539,7.463642539e-05,0.249859432,0.2501556217,7.526827225e-06,0.00301073089,100000,42,0.251332371,0.4922776829,51055

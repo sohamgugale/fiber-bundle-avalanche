@@ -1,0 +1,17 @@
+{
+  "profile": "full",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "seeds": {
+    "baseline": 42,
+    "extinction": 2026,
+    "tree_invariance": 2061,
+    "offspring_trials": 2072,
+    "scaling_base": 2093,
+    "generalized_base": 2114
+  },
+  "notes": "Results are generated from independent sampled strengths except the idealized extinction experiment. Full configuration is in experiments.py."
+}
